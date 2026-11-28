@@ -1,0 +1,3 @@
+# Extra names: <name> = <16-hex-digit hash from a VICTORY_TEX_DUMP file name>
+# The built-in names (motel_character, bridge_sky, ...) need no line here.
+# my_layer = 0123456789abcdef

@@ -1,0 +1,19 @@
+# Never commit game files, dumps or pictures
+*.png
+*.dds
+*.jpg
+*.webp
+*.bmp
+*.tga
+*.zip
+*.7z
+*.rar
+dump/
+dumps/
+*.xvc
+*.xvd
+*.msixvc
+*.rpf
+*.exe
+*.dll
+target/
